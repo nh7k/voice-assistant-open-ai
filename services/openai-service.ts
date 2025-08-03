@@ -2,7 +2,7 @@ export class OpenAIService {
   private apiKey: string
 
   constructor() {
-    this.apiKey = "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"
+    this.apiKey = ""
   }
 
   async generateResponse(userMessage: string): Promise<string> {
