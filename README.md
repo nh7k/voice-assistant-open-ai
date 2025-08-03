@@ -27,6 +27,46 @@ A fully functional, offline-first voice assistant web application built with Nex
 - **UI**: Tailwind CSS with shadcn/ui components
 - **API**: OpenRouter (OpenAI-compatible) integration
 
+setting.json 
+{
+  "workbench.colorTheme": "Default Dark Modern",
+  "explorer.confirmDelete": false,
+  "vscode-edge-devtools.webhintInstallNotification": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "code-runner.runInTerminal": true,
+  "C_Cpp.inlayHints.referenceOperator.showSpace": true,
+  "terminal.integrated.sendKeybindingsToShell": true,
+  "workbench.editorAssociations": {
+    "*.a": "default"
+  },
+  "cmake.configureOnOpen": true,
+  "redhat.telemetry.enabled": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "html",
+    "typescriptreact": "html"
+  },
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "files.autoSave": "afterDelay",
+  "git.enableSmartCommit": true,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "json.schemas": [
+  
+  ],
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "tailwindCSS.experimental.classRegex": [
+    ["cva\\$([^)]*)\\$", "[\"'`]([^\"'`]*).*?[\"'`]"],
+    ["cx\\$([^)]*)\\$", "(?:'|\"|`)([^']*)(?:'|\"|`)"]
+  ]
+}
+
+
 ## 📦 Project Structure
 
 \`\`\`
